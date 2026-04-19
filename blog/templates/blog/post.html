@@ -1,0 +1,29 @@
+{% extends "index.html" %}
+{% load static %}
+
+{% block title %}All Posts{% endblock title %}
+
+{% block css_files %}
+    <link rel="stylesheet" href="{% static "blog/css/includes/header.css" %}">
+    <link rel="stylesheet" href="{% static "blog/css/post.css" %}">
+{% endblock css_files %}
+
+{% block content %}
+    {% include "blog/includes/header.html"%}
+    <div class="container">
+        <div class="title_box">
+            <h1 class="title">{{post.title|title}}</h1>
+            <div class="title_box-info">
+                <img src="{% static "blog/"|add:post.img_url %}" alt="Post image">
+                <p>By {{post.author|title}}</p>
+                <p><span>Created at:</span> {{post.created_at|date:"j F Y"}}</p>
+                {% if post.updated_at != None %}
+                <p><span>Last updated at:</span> {{post.updated_at|date:"j F Y"}}</p>
+                {% endif %}
+            </div>
+        </div>
+        <div class="post_body">
+            <p>{{post.body}}</p>
+        </div>
+    </div>
+{% endblock content %}

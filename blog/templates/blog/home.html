@@ -1,0 +1,31 @@
+{% extends 'index.html' %} 
+{% load static %}
+
+{% block title %} My Blog {% endblock %} 
+
+{% block css_files %}
+  <link rel="stylesheet" href="{% static "blog/css/includes/header.css" %}">
+  <link rel="stylesheet" href="{% static "blog/css/home.css" %}">
+{% endblock css_files %}
+
+{% block content %}
+{% include "blog/includes/header.html" with page='home'%}
+<div class="container">
+  <div class="info">
+    <h3 class="info_title">My Latest Thoughts</h3>
+    <div class="info_posts">
+      {% for post in posts %}
+        <a href="{% url "post" post.id %}">
+          <div class="post">
+            <img src="{% static "blog/"|add:post.img_url %}" alt="Picture" class="post_img">
+            <h4 class="post_title">{{post.title|title}}</h4>
+            <p class="post_body">
+              {{post.body|slice:":100"}}
+            </p>
+          </div>
+        </a>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+{% endblock %}

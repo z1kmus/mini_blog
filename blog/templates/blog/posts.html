@@ -1,0 +1,28 @@
+{% extends "index.html" %}
+{% load static %}
+
+{% block title %}All Posts{% endblock title %}
+
+{% block css_files %}
+    <link rel="stylesheet" href="{% static "blog/css/includes/header.css" %}">
+    <link rel="stylesheet" href="{% static "blog/css/posts.css" %}">
+{% endblock css_files %}
+
+{% block content %}
+    {% include "blog/includes/header.html"%}
+    <div class="container">
+        <h1>My Collected Posts</h1>
+        <div class="posts">
+            {% for p in posts %}
+                <div class="post">
+                    <img src="{% static "blog/"|add:p.img_url %}" alt="image" class="post_img">
+                    <h4 class="post_title">{{p.title|title}}</h4>
+                    <p class="post_body">
+                        {{p.body|slice:":100"}}
+                    </p>
+                    <a class="post_btn" href="{% url "post" p.id %}">Read More</a>
+                </div>
+            {% endfor %}
+        </div>
+    </div>
+{% endblock content %}

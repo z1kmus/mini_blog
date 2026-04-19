@@ -1,0 +1,23 @@
+{% load static %}
+<header>
+    <div class="container">
+        <nav>
+            <h1 class="nav_logo"><a href="{% url "home" %}">MZ'Blog</a></h1>
+            <a class="nav_btn" href="{% url "posts" %}">All Posts</a>
+        </nav>
+    
+        {% if page == 'home' %}
+        <section class="about">
+            <div class="about_title">
+                <div class="title_img"><img src="{% static "blog/me.png" %}" alt="My photo"></div>
+                <div class="title">
+                    <h1>Mustafo's <br> Blog</h1>
+                </div>
+            </div>
+            <div class="about_body">
+                <p>Hi, I am Mustafo ang I love to blog about chess and the world!</p>
+            </div>
+        </section>
+        {% endif %}
+    </div>
+</header>

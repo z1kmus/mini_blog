@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Inconsolata", monospace;
+}
+
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+    /* text-align: center; */
+}
+
+.posts {
+    width: 100%;
+    display: flex;
+    justify-content: left;
+    /* align-items: center; */
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 40px 0;
+}
+
+.post {
+    /* padding: 15px 10px 30px;  */
+    transition: .3s ease;
+    width: 300px;
+    /* box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px; */
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    /* border-radius: 3px; */
+}
+
+
+.post .post_title{
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.post .post_img {
+    width: 100%;
+    object-fit: cover;
+    /* border-radius: 50%; */
+    margin-bottom: 0.5rem;
+}
+
+.post .post_body {
+    font-size: 18px;
+    margin: 0 10px 15px;
+    text-align: left;
+}
+
+.post_btn {
+    margin: 0 10px 15px;
+    display: inline-block;
+    text-align: left !important;
+    color: white;
+    background-color: #380181;
+    text-decoration: none;
+    padding: 5px 7px;
+    cursor: pointer;
+    font-size: 20px;
+    border: 1px solid #380181;
+    transition: 0.3s ease;
+}
+
+.post_btn:hover {
+    color: #000;
+    background-color: #fff;
+
+}

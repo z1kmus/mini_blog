@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Inconsolata", monospace;
+}
+
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+}
+.info {
+    width: 1000px;
+    margin: 0 auto;
+    padding: 3rem 2.5rem 1.5rem;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    border-radius: 1rem;
+    /* text-align: center; */
+    margin-top: -100px;
+    background-color: #fff;
+    color: #000;
+}
+
+.info_title {
+    text-align: center;
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.info_posts {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    gap: 1rem;
+}
+
+.post {
+    padding: 15px 10px 30px; 
+    transition: .3s ease;
+}
+
+.post:hover,
+.post:active {
+    background-color: #4A01A3;
+    transform: scale(1.05);
+    color: #fff;
+    cursor: pointer;
+}
+
+.post .post_title{
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+.post .post_img {
+    width: 5rem;
+    height: 5rem;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 0.5rem;
+}
+
+.post .post_body {
+    font-size: 18px;
+}
+
